@@ -88,7 +88,7 @@ namespace poyito
             {
                 Console.WriteLine("\n--- LISTA DE PRODUCTOS ---");
                 Console.WriteLine("{0,-12} {1,-18} {2,-12} {3,12} {4,15} {5, 15}", "Producto", "Nombre", "Código", "Cantidad", "Precio", "Total");
-                Console.WriteLine(new string('-', 60));
+                Console.WriteLine(new string('-', 89));
                 for (int i = 0; i < contador; i++)
                 {
                     Console.WriteLine("{0,-12} {1,-18} {2,-12} {3,12} {4,15:C2} {5,15:C2}",
@@ -377,3 +377,4 @@ namespace poyito
         }
     }
 }
+
